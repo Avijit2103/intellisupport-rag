@@ -6,7 +6,6 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-pgvector-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=flat&logo=docker&logoColor=white)
 
-**Personal portfolio project by [Avijit2103](https://github.com/Avijit2103)**
 
 I built IntelliSupport to practice **end-to-end RAG**: document ingestion, vector indexing, hybrid retrieval (dense + sparse), and LLM answers grounded in retrieved context—with optional LLM-as-judge evaluation and user feedback.
 
