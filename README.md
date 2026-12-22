@@ -192,14 +192,6 @@ Benchmark suite (`BENCHMARK_TEST_CASES`) on this codebase:
 
 ---
 
-## About this repository
-
-This is my personal learning and portfolio project. You are welcome to clone it, run it locally, and adapt it for your own experiments.
-
-**Author:** [Avijit2103](https://github.com/Avijit2103)
 
 ---
 
-## License
-
-MIT — use and modify freely; attribution appreciated.
